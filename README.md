@@ -1,4 +1,4 @@
-# Douyin Keep Playing（抖音保持播放）
+# Douyin Keep Playing（保持抖音后台播放）
 
 防止抖音直播在标签页长时间无操作或切到后台时自动暂停的 Chrome 扩展。
 
